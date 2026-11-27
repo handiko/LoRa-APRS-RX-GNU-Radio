@@ -1,78 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" width="1000" height="480" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" role="img" aria-label="How the APRS parser reads one packet">
-<title>How the APRS parser reads one packet</title>
-<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3d3d3a"/></marker><marker id="ahc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#A32D2D"/></marker><marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F6E56"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="aha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B45309"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B91C1C"/></marker></defs>
-<rect width="100%" height="100%" fill="#ffffff"/>
-<text x="30.0" y="22.0" font-size="15" fill="#2b2b29" font-weight="700" text-anchor="start" dominant-baseline="central">From the 85 decoded bytes to a position on the map (EPB 3)</text>
-<rect x="30.0" y="70.0" width="94.4" height="30.0" rx="3" fill="#A32D2D" stroke="#ffffff" stroke-width="1"/>
-<text x="77.2" y="85.0" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace">&lt;\xFF\x01</text>
-<path d="M77.2 100.0 L77.2 112.0" fill="none" stroke="#A32D2D" stroke-width="1"/>
-<text x="77.2" y="120.0" font-size="10.5" fill="#A32D2D" font-weight="700" text-anchor="middle" dominant-baseline="central">LoRa-APRS marker,</text>
-<text x="77.2" y="133.0" font-size="10" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">removed</text>
-<rect x="127.4" y="70.0" width="84.8" height="30.0" rx="3" fill="#1d4ed8" stroke="#ffffff" stroke-width="1"/>
-<text x="169.8" y="85.0" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace">YB1SDL-9</text>
-<path d="M169.8 100.0 L169.8 146.0" fill="none" stroke="#1d4ed8" stroke-width="1"/>
-<text x="169.8" y="154.0" font-size="10.5" fill="#1d4ed8" font-weight="700" text-anchor="middle" dominant-baseline="central">from</text>
-<text x="169.8" y="167.0" font-size="10" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">(callsign-SSID)</text>
-<rect x="215.2" y="70.0" width="56.0" height="30.0" rx="3" fill="#1d4ed8" stroke="#ffffff" stroke-width="1"/>
-<text x="243.2" y="85.0" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace">&gt;APRS</text>
-<path d="M243.2 100.0 L243.2 112.0" fill="none" stroke="#1d4ed8" stroke-width="1"/>
-<text x="243.2" y="120.0" font-size="10.5" fill="#1d4ed8" font-weight="700" text-anchor="middle" dominant-baseline="central">to</text>
-<text x="243.2" y="133.0" font-size="10" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">(generic)</text>
-<rect x="274.2" y="70.0" width="84.8" height="30.0" rx="3" fill="#1d4ed8" stroke="#ffffff" stroke-width="1"/>
-<text x="316.6" y="85.0" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace">,WIDE2-2</text>
-<path d="M316.6 100.0 L316.6 146.0" fill="none" stroke="#1d4ed8" stroke-width="1"/>
-<text x="316.6" y="154.0" font-size="10.5" fill="#1d4ed8" font-weight="700" text-anchor="middle" dominant-baseline="central">path</text>
-<text x="316.6" y="167.0" font-size="10" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">(digipeat ×2)</text>
-<rect x="362.0" y="70.0" width="17.6" height="30.0" rx="3" fill="#6b6b66" stroke="#ffffff" stroke-width="1"/>
-<text x="370.8" y="85.0" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace">:</text>
-<path d="M370.8 100.0 L370.8 180.0" fill="none" stroke="#6b6b66" stroke-width="1"/>
-<text x="370.8" y="188.0" font-size="10.5" fill="#6b6b66" font-weight="700" text-anchor="middle" dominant-baseline="central">start of</text>
-<text x="370.8" y="201.0" font-size="10" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">info field</text>
-<rect x="382.6" y="70.0" width="17.6" height="30.0" rx="3" fill="#0F6E56" stroke="#ffffff" stroke-width="1"/>
-<text x="391.4" y="85.0" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace">!</text>
-<path d="M391.4 100.0 L391.4 112.0" fill="none" stroke="#0F6E56" stroke-width="1"/>
-<text x="391.4" y="120.0" font-size="10.5" fill="#0F6E56" font-weight="700" text-anchor="middle" dominant-baseline="central">position,</text>
-<text x="391.4" y="133.0" font-size="10" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">no timestamp</text>
-<rect x="403.2" y="70.0" width="84.8" height="30.0" rx="3" fill="#0F6E56" stroke="#ffffff" stroke-width="1"/>
-<text x="445.6" y="85.0" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace">0620.56S</text>
-<path d="M445.6 100.0 L445.6 146.0" fill="none" stroke="#0F6E56" stroke-width="1"/>
-<text x="445.6" y="154.0" font-size="10.5" fill="#0F6E56" font-weight="700" text-anchor="middle" dominant-baseline="central">6°20.56' S</text>
-<text x="445.6" y="167.0" font-size="10" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">= −6.34267</text>
-<rect x="491.0" y="70.0" width="17.6" height="30.0" rx="3" fill="#B45309" stroke="#ffffff" stroke-width="1"/>
-<text x="499.8" y="85.0" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace">/</text>
-<path d="M499.8 100.0 L499.8 180.0" fill="none" stroke="#B45309" stroke-width="1"/>
-<text x="499.8" y="188.0" font-size="10.5" fill="#B45309" font-weight="700" text-anchor="middle" dominant-baseline="central">symbol</text>
-<text x="499.8" y="201.0" font-size="10" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">table</text>
-<rect x="511.6" y="70.0" width="94.4" height="30.0" rx="3" fill="#0F6E56" stroke="#ffffff" stroke-width="1"/>
-<text x="558.8" y="85.0" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace">10640.32E</text>
-<path d="M558.8 100.0 L558.8 112.0" fill="none" stroke="#0F6E56" stroke-width="1"/>
-<text x="558.8" y="120.0" font-size="10.5" fill="#0F6E56" font-weight="700" text-anchor="middle" dominant-baseline="central">106°40.32' E</text>
-<text x="558.8" y="133.0" font-size="10" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">= +106.67200</text>
-<rect x="30.0" y="220.0" width="17.6" height="30.0" rx="3" fill="#B45309" stroke="#ffffff" stroke-width="1"/>
-<text x="38.8" y="235.0" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace">&gt;</text>
-<path d="M38.8 250.0 L38.8 262.0" fill="none" stroke="#B45309" stroke-width="1"/>
-<text x="38.8" y="270.0" font-size="10.5" fill="#B45309" font-weight="700" text-anchor="middle" dominant-baseline="central">symbol</text>
-<text x="38.8" y="283.0" font-size="10" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">= car</text>
-<rect x="50.6" y="220.0" width="75.2" height="30.0" rx="3" fill="#0F6E56" stroke="#ffffff" stroke-width="1"/>
-<text x="88.2" y="235.0" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace">188/000</text>
-<path d="M88.2 250.0 L88.2 296.0" fill="none" stroke="#0F6E56" stroke-width="1"/>
-<text x="88.2" y="304.0" font-size="10.5" fill="#0F6E56" font-weight="700" text-anchor="middle" dominant-baseline="central">course 188°</text>
-<text x="88.2" y="317.0" font-size="10" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">speed 0 kn</text>
-<rect x="128.8" y="220.0" width="238.4" height="30.0" rx="3" fill="#15803d" stroke="#ffffff" stroke-width="1"/>
-<text x="248.0" y="235.0" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace">Testing 1..2..3..  2.0V </text>
-<path d="M248.0 250.0 L248.0 262.0" fill="none" stroke="#15803d" stroke-width="1"/>
-<text x="248.0" y="270.0" font-size="10.5" fill="#15803d" font-weight="700" text-anchor="middle" dominant-baseline="central">free-text</text>
-<text x="248.0" y="283.0" font-size="10" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">comment</text>
-<rect x="370.2" y="220.0" width="94.4" height="30.0" rx="3" fill="#0F6E56" stroke="#ffffff" stroke-width="1"/>
-<text x="417.4" y="235.0" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace">/A=000210</text>
-<path d="M417.4 250.0 L417.4 296.0" fill="none" stroke="#0F6E56" stroke-width="1"/>
-<text x="417.4" y="304.0" font-size="10.5" fill="#0F6E56" font-weight="700" text-anchor="middle" dominant-baseline="central">altitude</text>
-<text x="417.4" y="317.0" font-size="10" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">210 ft = 64 m</text>
-<rect x="30.0" y="370.0" width="940.0" height="92.0" rx="6" fill="#fbfbf9" stroke="#d4d4cf" stroke-width="1"/>
-<text x="44.0" y="386.0" font-size="11" fill="#2b2b29" font-weight="400" text-anchor="start" dominant-baseline="central" xml:space="preserve" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace">[APRS #1] YB1SDL-9&gt;APRS,WIDE2-2:!0620.56S/10640.32E&gt;188/000Testing 1..2..3..  2.0V /A=000210</text>
-<text x="44.0" y="402.0" font-size="11" fill="#2b2b29" font-weight="400" text-anchor="start" dominant-baseline="central" xml:space="preserve" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace">    From YB1SDL-9  to APRS  via WIDE2-2</text>
-<text x="44.0" y="417.0" font-size="11" fill="#2b2b29" font-weight="400" text-anchor="start" dominant-baseline="central" xml:space="preserve" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace">    Position: -6.34267, +106.67200   (6°20.560'S 106°40.320'E)</text>
-<text x="44.0" y="432.0" font-size="11" fill="#2b2b29" font-weight="400" text-anchor="start" dominant-baseline="central" xml:space="preserve" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace">    symbol /&gt;  (car)  (uncompressed)    course 188°  speed 0 km/h  alt 64 m</text>
-<text x="44.0" y="447.0" font-size="11" fill="#2b2b29" font-weight="400" text-anchor="start" dominant-baseline="central" xml:space="preserve" font-family="DejaVu Sans Mono, Consolas, Menlo, monospace">    Comment: Testing 1..2..3..  2.0V        Map:  https://aprs.fi/#!call=a%2FYB1SDL-9</text>
-<text x="30.0" y="356.0" font-size="12" fill="#2b2b29" font-weight="700" text-anchor="start" dominant-baseline="central">What the console prints for it</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" width="1000" height="580" font-family="Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" role="img" aria-label="How the APRS parser reads one packet"><title>How the APRS parser reads one packet</title><defs><marker id="a" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#1b1b1b"/></marker><marker id="o" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L10,5 L0,9" fill="none" stroke="#1b1b1b" stroke-width="1.4"/></marker><marker id="r" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#a3312a"/></marker></defs><rect width="100%" height="100%" fill="#ffffff"/>
+<text x="20.0" y="26.0" font-size="19" fill="#1b1b1b" font-weight="700" text-anchor="start" dominant-baseline="central" xml:space="preserve">Fig. 5  From 85 decoded bytes to a dot on the map (EPB 3)</text>
+<rect x="30.0" y="84.0" width="103.8" height="34.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="81.9" y="101.0" font-size="15" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" xml:space="preserve">&lt;\xFF\x01</text>
+<line x1="81.9" y1="118.0" x2="81.9" y2="132.0" stroke="#1b1b1b" stroke-width="1"/>
+<text x="81.9" y="142.0" font-size="13.5" fill="#1b1b1b" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve">LoRa-APRS marker</text>
+<text x="81.9" y="158.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">removed</text>
+<rect x="137.8" y="84.0" width="93.6" height="34.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="184.6" y="101.0" font-size="15" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" xml:space="preserve">YB1SDL-9</text>
+<line x1="184.6" y1="118.0" x2="184.6" y2="170.0" stroke="#1b1b1b" stroke-width="1"/>
+<text x="184.6" y="180.0" font-size="13.5" fill="#1b1b1b" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve">from</text>
+<text x="184.6" y="196.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">callsign-SSID</text>
+<rect x="235.4" y="84.0" width="63.0" height="34.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="266.9" y="101.0" font-size="15" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" xml:space="preserve">&gt;APRS</text>
+<line x1="266.9" y1="118.0" x2="266.9" y2="132.0" stroke="#1b1b1b" stroke-width="1"/>
+<text x="266.9" y="142.0" font-size="13.5" fill="#1b1b1b" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve">to</text>
+<text x="266.9" y="158.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">generic</text>
+<rect x="302.4" y="84.0" width="93.6" height="34.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="349.2" y="101.0" font-size="15" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" xml:space="preserve">,WIDE2-2</text>
+<line x1="349.2" y1="118.0" x2="349.2" y2="170.0" stroke="#1b1b1b" stroke-width="1"/>
+<text x="349.2" y="180.0" font-size="13.5" fill="#1b1b1b" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve">path</text>
+<text x="349.2" y="196.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">digipeat ×2</text>
+<rect x="400.0" y="84.0" width="22.2" height="34.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="411.1" y="101.0" font-size="15" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" xml:space="preserve">:</text>
+<line x1="411.1" y1="84.0" x2="411.1" y2="76.0" stroke="#1b1b1b" stroke-width="1"/>
+<text x="411.1" y="66.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">info field starts</text>
+<rect x="426.2" y="84.0" width="22.2" height="34.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="437.3" y="101.0" font-size="15" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" xml:space="preserve">!</text>
+<line x1="437.3" y1="118.0" x2="437.3" y2="132.0" stroke="#1b1b1b" stroke-width="1"/>
+<text x="437.3" y="142.0" font-size="13.5" fill="#1b1b1b" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve">position</text>
+<text x="437.3" y="158.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">no timestamp</text>
+<rect x="452.4" y="84.0" width="93.6" height="34.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="499.2" y="101.0" font-size="15" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" xml:space="preserve">0620.56S</text>
+<line x1="499.2" y1="118.0" x2="499.2" y2="170.0" stroke="#1b1b1b" stroke-width="1"/>
+<text x="499.2" y="180.0" font-size="13.5" fill="#1b1b1b" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve">6°20.56′ S</text>
+<text x="499.2" y="196.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">−6.34267</text>
+<rect x="550.0" y="84.0" width="22.2" height="34.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="561.1" y="101.0" font-size="15" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" xml:space="preserve">/</text>
+<line x1="561.1" y1="118.0" x2="561.1" y2="208.0" stroke="#1b1b1b" stroke-width="1"/>
+<text x="561.1" y="218.0" font-size="13.5" fill="#1b1b1b" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve">symbol</text>
+<text x="561.1" y="234.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">table</text>
+<rect x="576.2" y="84.0" width="103.8" height="34.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="628.1" y="101.0" font-size="15" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" xml:space="preserve">10640.32E</text>
+<line x1="628.1" y1="118.0" x2="628.1" y2="132.0" stroke="#1b1b1b" stroke-width="1"/>
+<text x="628.1" y="142.0" font-size="13.5" fill="#1b1b1b" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve">106°40.32′ E</text>
+<text x="628.1" y="158.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">+106.67200</text>
+<rect x="30.0" y="254.0" width="22.2" height="34.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="41.1" y="271.0" font-size="15" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" xml:space="preserve">&gt;</text>
+<line x1="41.1" y1="288.0" x2="41.1" y2="302.0" stroke="#1b1b1b" stroke-width="1"/>
+<text x="41.1" y="312.0" font-size="13.5" fill="#1b1b1b" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve">symbol</text>
+<text x="41.1" y="328.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">car</text>
+<rect x="56.2" y="254.0" width="83.4" height="34.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="97.9" y="271.0" font-size="15" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" xml:space="preserve">188/000</text>
+<line x1="97.9" y1="288.0" x2="97.9" y2="340.0" stroke="#1b1b1b" stroke-width="1"/>
+<text x="97.9" y="350.0" font-size="13.5" fill="#1b1b1b" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve">course 188°</text>
+<text x="97.9" y="366.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">speed 0 kn</text>
+<rect x="143.6" y="254.0" width="256.8" height="34.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="272.0" y="271.0" font-size="15" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" xml:space="preserve">Testing 1..2..3..  2.0V </text>
+<line x1="272.0" y1="288.0" x2="272.0" y2="302.0" stroke="#1b1b1b" stroke-width="1"/>
+<text x="272.0" y="312.0" font-size="13.5" fill="#1b1b1b" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve">free-text</text>
+<text x="272.0" y="328.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">comment</text>
+<rect x="404.4" y="254.0" width="103.8" height="34.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="456.3" y="271.0" font-size="15" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" xml:space="preserve">/A=000210</text>
+<line x1="456.3" y1="288.0" x2="456.3" y2="340.0" stroke="#1b1b1b" stroke-width="1"/>
+<text x="456.3" y="350.0" font-size="13.5" fill="#1b1b1b" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve">altitude</text>
+<text x="456.3" y="366.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">210 ft = 64 m</text>
+<text x="20.0" y="414.0" font-size="15" fill="#1b1b1b" font-weight="700" text-anchor="start" dominant-baseline="central" xml:space="preserve">What the console prints for it</text>
+<rect x="20.0" y="436.0" width="960.0" height="118.0" rx="0" fill="#ffffff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="34.0" y="454.0" font-size="12.5" fill="#1b1b1b" font-weight="400" text-anchor="start" dominant-baseline="central" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" xml:space="preserve">[APRS #1] YB1SDL-9&gt;APRS,WIDE2-2:!0620.56S/10640.32E&gt;188/000Testing 1..2..3..  2.0V /A=000210</text>
+<text x="34.0" y="474.0" font-size="12.5" fill="#1b1b1b" font-weight="400" text-anchor="start" dominant-baseline="central" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" xml:space="preserve">    From YB1SDL-9  to APRS  via WIDE2-2</text>
+<text x="34.0" y="494.0" font-size="12.5" fill="#1b1b1b" font-weight="400" text-anchor="start" dominant-baseline="central" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" xml:space="preserve">    Position: -6.34267, +106.67200   (6°20.560'S 106°40.320'E)</text>
+<text x="34.0" y="514.0" font-size="12.5" fill="#1b1b1b" font-weight="400" text-anchor="start" dominant-baseline="central" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" xml:space="preserve">    symbol /&gt;  (car)  (uncompressed)    course 188°  speed 0 km/h  alt 64 m</text>
+<text x="34.0" y="534.0" font-size="12.5" fill="#1b1b1b" font-weight="400" text-anchor="start" dominant-baseline="central" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" xml:space="preserve">    Comment: Testing 1..2..3..  2.0V        Map: https://aprs.fi/#!call=a%2FYB1SDL-9</text>
 </svg>

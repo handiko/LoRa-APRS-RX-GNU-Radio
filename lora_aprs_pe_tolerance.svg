@@ -1,63 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" width="1000" height="330" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" role="img" aria-label="How much drift each receiver version survives, tested on the real frame">
-<title>How much drift each receiver version survives, tested on the real frame</title>
-<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3d3d3a"/></marker><marker id="ahc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#A32D2D"/></marker><marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F6E56"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="aha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B45309"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B91C1C"/></marker></defs>
-<rect width="100%" height="100%" fill="#ffffff"/>
-<text x="30.0" y="22.0" font-size="15" fill="#2b2b29" font-weight="700" text-anchor="start" dominant-baseline="central">Drift during the payload that each version survives (your real frame, extra drift added)</text>
-<rect x="190.0" y="70.0" width="760.0" height="170.0" rx="0" fill="#ffffff" stroke="#cfcfca" stroke-width="1"/>
-<path d="M250.0 240.0 L250.0 244.0" fill="none" stroke="#6b6b66" stroke-width="1"/>
-<text x="250.0" y="254.0" font-size="10" fill="#6b6b66" font-weight="400" text-anchor="middle" dominant-baseline="central">-300 Hz</text>
-<path d="M350.0 240.0 L350.0 244.0" fill="none" stroke="#6b6b66" stroke-width="1"/>
-<text x="350.0" y="254.0" font-size="10" fill="#6b6b66" font-weight="400" text-anchor="middle" dominant-baseline="central">-200 Hz</text>
-<path d="M450.0 240.0 L450.0 244.0" fill="none" stroke="#6b6b66" stroke-width="1"/>
-<text x="450.0" y="254.0" font-size="10" fill="#6b6b66" font-weight="400" text-anchor="middle" dominant-baseline="central">-100 Hz</text>
-<path d="M550.0 240.0 L550.0 244.0" fill="none" stroke="#6b6b66" stroke-width="1"/>
-<text x="550.0" y="254.0" font-size="10" fill="#6b6b66" font-weight="400" text-anchor="middle" dominant-baseline="central">0</text>
-<path d="M650.0 240.0 L650.0 244.0" fill="none" stroke="#6b6b66" stroke-width="1"/>
-<text x="650.0" y="254.0" font-size="10" fill="#6b6b66" font-weight="400" text-anchor="middle" dominant-baseline="central">+100 Hz</text>
-<path d="M750.0 240.0 L750.0 244.0" fill="none" stroke="#6b6b66" stroke-width="1"/>
-<text x="750.0" y="254.0" font-size="10" fill="#6b6b66" font-weight="400" text-anchor="middle" dominant-baseline="central">+200 Hz</text>
-<path d="M850.0 240.0 L850.0 244.0" fill="none" stroke="#6b6b66" stroke-width="1"/>
-<text x="850.0" y="254.0" font-size="10" fill="#6b6b66" font-weight="400" text-anchor="middle" dominant-baseline="central">+300 Hz</text>
-<path d="M950.0 240.0 L950.0 244.0" fill="none" stroke="#6b6b66" stroke-width="1"/>
-<text x="950.0" y="254.0" font-size="10" fill="#6b6b66" font-weight="400" text-anchor="middle" dominant-baseline="central">+400 Hz</text>
-<text x="570.0" y="272.0" font-size="11" fill="#6b6b66" font-weight="600" text-anchor="middle" dominant-baseline="central">total frequency change from the start to the end of the payload</text>
-<path d="M550.0 70.0 L550.0 240.0" fill="none" stroke="#6b6b66" stroke-width="1" stroke-dasharray="3 3"/>
-<rect x="539.0" y="82.8" width="122.0" height="59.5" fill="#E3F4E8" fill-opacity="1"/>
-<rect x="240.0" y="167.8" width="665.0" height="59.5" fill="#E3F4E8" fill-opacity="1"/>
-<text x="180.0" y="112.5" font-size="12" fill="#2b2b29" font-weight="700" text-anchor="end" dominant-baseline="central">WITHOUT tracking</text>
-<text x="180.0" y="197.5" font-size="12" fill="#2b2b29" font-weight="700" text-anchor="end" dominant-baseline="central">WITH tracking</text>
-<circle cx="250.0" cy="112.5" r="6" fill="#B91C1C" stroke="none"/>
-<circle cx="450.0" cy="112.5" r="6" fill="#B91C1C" stroke="none"/>
-<circle cx="490.0" cy="112.5" r="6" fill="#B91C1C" stroke="none"/>
-<circle cx="505.0" cy="112.5" r="6" fill="#B91C1C" stroke="none"/>
-<circle cx="520.0" cy="112.5" r="6" fill="#B91C1C" stroke="none"/>
-<circle cx="535.0" cy="112.5" r="6" fill="#B91C1C" stroke="none"/>
-<circle cx="595.0" cy="112.5" r="6" fill="#15803d" stroke="none"/>
-<circle cx="645.0" cy="112.5" r="6" fill="#15803d" stroke="none"/>
-<circle cx="695.0" cy="112.5" r="6" fill="#B91C1C" stroke="none"/>
-<circle cx="745.0" cy="112.5" r="6" fill="#B91C1C" stroke="none"/>
-<circle cx="795.0" cy="112.5" r="6" fill="#B91C1C" stroke="none"/>
-<circle cx="895.0" cy="112.5" r="6" fill="#B91C1C" stroke="none"/>
-<circle cx="250.0" cy="197.5" r="6" fill="#15803d" stroke="none"/>
-<circle cx="450.0" cy="197.5" r="6" fill="#15803d" stroke="none"/>
-<circle cx="490.0" cy="197.5" r="6" fill="#15803d" stroke="none"/>
-<circle cx="505.0" cy="197.5" r="6" fill="#15803d" stroke="none"/>
-<circle cx="520.0" cy="197.5" r="6" fill="#15803d" stroke="none"/>
-<circle cx="535.0" cy="197.5" r="6" fill="#15803d" stroke="none"/>
-<circle cx="595.0" cy="197.5" r="6" fill="#15803d" stroke="none"/>
-<circle cx="645.0" cy="197.5" r="6" fill="#15803d" stroke="none"/>
-<circle cx="695.0" cy="197.5" r="6" fill="#15803d" stroke="none"/>
-<circle cx="745.0" cy="197.5" r="6" fill="#15803d" stroke="none"/>
-<circle cx="795.0" cy="197.5" r="6" fill="#15803d" stroke="none"/>
-<circle cx="895.0" cy="197.5" r="6" fill="#15803d" stroke="none"/>
-<text x="530.0" y="90.5" font-size="11" fill="#15803d" font-weight="700" text-anchor="end" dominant-baseline="central">survives ≈ −11 … +111 Hz (estimated from the bin layout)</text>
-<text x="550.0" y="175.5" font-size="11" fill="#15803d" font-weight="700" text-anchor="middle" dominant-baseline="central">every tested case from −300 to +345 Hz decodes</text>
-<path d="M595.0 56.0 L595.0 103.5" fill="none" stroke="#1d4ed8" stroke-width="1.4" marker-end="url(#ahb)"/>
-<text x="601.0" y="52.0" font-size="10.5" fill="#1d4ed8" font-weight="700" text-anchor="start" dominant-baseline="central">your recorded frame (+45 Hz)</text>
-<circle cx="196.0" cy="300.0" r="4" fill="#15803d" stroke="none"/>
-<text x="206.0" y="300.0" font-size="11" fill="#2b2b29" font-weight="400" text-anchor="start" dominant-baseline="central">CRC OK</text>
-<circle cx="271.0" cy="300.0" r="4" fill="#B91C1C" stroke="none"/>
-<text x="281.0" y="300.0" font-size="11" fill="#2b2b29" font-weight="400" text-anchor="start" dominant-baseline="central">CRC FAIL</text>
-<rect x="352.2" y="293.0" width="22.0" height="14.0" fill="#E3F4E8" fill-opacity="0.5"/>
-<text x="380.2" y="300.0" font-size="11" fill="#2b2b29" font-weight="400" text-anchor="start" dominant-baseline="central">range that decodes (tested span)</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" role="img" aria-label="Drift tolerance with and without tracking"><title>Drift tolerance with and without tracking</title><defs><marker id="a" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#1b1b1b"/></marker><marker id="o" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L10,5 L0,9" fill="none" stroke="#1b1b1b" stroke-width="1.4"/></marker><marker id="r" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#a3312a"/></marker></defs><rect width="100%" height="100%" fill="#ffffff"/>
+<text x="20.0" y="26.0" font-size="19" fill="#1b1b1b" font-weight="700" text-anchor="start" dominant-baseline="central" xml:space="preserve">Fig. 10  How much drift each version survives (my real frame, extra drift added)</text>
+<line x1="200.0" y1="250.0" x2="940.0" y2="250.0" stroke="#1b1b1b" stroke-width="1.2"/>
+<line x1="200.0" y1="80.0" x2="200.0" y2="250.0" stroke="#1b1b1b" stroke-width="1.2"/>
+<line x1="258.4" y1="250.0" x2="258.4" y2="255.0" stroke="#1b1b1b" stroke-width="1.1"/>
+<text x="258.4" y="267.0" font-size="13" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">−300 Hz</text>
+<line x1="355.8" y1="250.0" x2="355.8" y2="255.0" stroke="#1b1b1b" stroke-width="1.1"/>
+<text x="355.8" y="267.0" font-size="13" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">−200 Hz</text>
+<line x1="453.2" y1="250.0" x2="453.2" y2="255.0" stroke="#1b1b1b" stroke-width="1.1"/>
+<text x="453.2" y="267.0" font-size="13" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">−100 Hz</text>
+<line x1="550.5" y1="250.0" x2="550.5" y2="255.0" stroke="#1b1b1b" stroke-width="1.1"/>
+<text x="550.5" y="267.0" font-size="13" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">0</text>
+<line x1="647.9" y1="250.0" x2="647.9" y2="255.0" stroke="#1b1b1b" stroke-width="1.1"/>
+<text x="647.9" y="267.0" font-size="13" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">+100 Hz</text>
+<line x1="745.3" y1="250.0" x2="745.3" y2="255.0" stroke="#1b1b1b" stroke-width="1.1"/>
+<text x="745.3" y="267.0" font-size="13" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">+200 Hz</text>
+<line x1="842.6" y1="250.0" x2="842.6" y2="255.0" stroke="#1b1b1b" stroke-width="1.1"/>
+<text x="842.6" y="267.0" font-size="13" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">+300 Hz</text>
+<line x1="940.0" y1="250.0" x2="940.0" y2="255.0" stroke="#1b1b1b" stroke-width="1.1"/>
+<text x="940.0" y="267.0" font-size="13" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">+400 Hz</text>
+<text x="570.0" y="290.0" font-size="14" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">total frequency change from the start to the end of the payload</text>
+<line x1="550.5" y1="80.0" x2="550.5" y2="250.0" stroke="#666666" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="539.8" y="105.0" width="118.8" height="40.0" rx="0" fill="#f2f2f2" stroke="none" stroke-width="0"/>
+<rect x="248.7" y="185.0" width="647.5" height="40.0" rx="0" fill="#f2f2f2" stroke="none" stroke-width="0"/>
+<text x="186.0" y="125.0" font-size="14" fill="#1b1b1b" font-weight="700" text-anchor="end" dominant-baseline="central" xml:space="preserve">without tracking</text>
+<text x="186.0" y="205.0" font-size="14" fill="#1b1b1b" font-weight="700" text-anchor="end" dominant-baseline="central" xml:space="preserve">with tracking</text>
+<circle cx="258.4" cy="125.0" r="6.50" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<line x1="254.4" y1="121.0" x2="262.4" y2="129.0" stroke="#1b1b1b" stroke-width="1.4"/>
+<line x1="254.4" y1="129.0" x2="262.4" y2="121.0" stroke="#1b1b1b" stroke-width="1.4"/>
+<circle cx="258.4" cy="205.0" r="6.50" fill="#1b1b1b" stroke="none" stroke-width="0"/>
+<circle cx="453.2" cy="125.0" r="6.50" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<line x1="449.2" y1="121.0" x2="457.2" y2="129.0" stroke="#1b1b1b" stroke-width="1.4"/>
+<line x1="449.2" y1="129.0" x2="457.2" y2="121.0" stroke="#1b1b1b" stroke-width="1.4"/>
+<circle cx="453.2" cy="205.0" r="6.50" fill="#1b1b1b" stroke="none" stroke-width="0"/>
+<circle cx="492.1" cy="125.0" r="6.50" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<line x1="488.1" y1="121.0" x2="496.1" y2="129.0" stroke="#1b1b1b" stroke-width="1.4"/>
+<line x1="488.1" y1="129.0" x2="496.1" y2="121.0" stroke="#1b1b1b" stroke-width="1.4"/>
+<circle cx="492.1" cy="205.0" r="6.50" fill="#1b1b1b" stroke="none" stroke-width="0"/>
+<circle cx="506.7" cy="125.0" r="6.50" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<line x1="502.7" y1="121.0" x2="510.7" y2="129.0" stroke="#1b1b1b" stroke-width="1.4"/>
+<line x1="502.7" y1="129.0" x2="510.7" y2="121.0" stroke="#1b1b1b" stroke-width="1.4"/>
+<circle cx="506.7" cy="205.0" r="6.50" fill="#1b1b1b" stroke="none" stroke-width="0"/>
+<circle cx="521.3" cy="125.0" r="6.50" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<line x1="517.3" y1="121.0" x2="525.3" y2="129.0" stroke="#1b1b1b" stroke-width="1.4"/>
+<line x1="517.3" y1="129.0" x2="525.3" y2="121.0" stroke="#1b1b1b" stroke-width="1.4"/>
+<circle cx="521.3" cy="205.0" r="6.50" fill="#1b1b1b" stroke="none" stroke-width="0"/>
+<circle cx="535.9" cy="125.0" r="6.50" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<line x1="531.9" y1="121.0" x2="539.9" y2="129.0" stroke="#1b1b1b" stroke-width="1.4"/>
+<line x1="531.9" y1="129.0" x2="539.9" y2="121.0" stroke="#1b1b1b" stroke-width="1.4"/>
+<circle cx="535.9" cy="205.0" r="6.50" fill="#1b1b1b" stroke="none" stroke-width="0"/>
+<circle cx="594.3" cy="125.0" r="6.50" fill="#1b1b1b" stroke="none" stroke-width="0"/>
+<circle cx="594.3" cy="205.0" r="6.50" fill="#1b1b1b" stroke="none" stroke-width="0"/>
+<circle cx="643.0" cy="125.0" r="6.50" fill="#1b1b1b" stroke="none" stroke-width="0"/>
+<circle cx="643.0" cy="205.0" r="6.50" fill="#1b1b1b" stroke="none" stroke-width="0"/>
+<circle cx="691.7" cy="125.0" r="6.50" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<line x1="687.7" y1="121.0" x2="695.7" y2="129.0" stroke="#1b1b1b" stroke-width="1.4"/>
+<line x1="687.7" y1="129.0" x2="695.7" y2="121.0" stroke="#1b1b1b" stroke-width="1.4"/>
+<circle cx="691.7" cy="205.0" r="6.50" fill="#1b1b1b" stroke="none" stroke-width="0"/>
+<circle cx="740.4" cy="125.0" r="6.50" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<line x1="736.4" y1="121.0" x2="744.4" y2="129.0" stroke="#1b1b1b" stroke-width="1.4"/>
+<line x1="736.4" y1="129.0" x2="744.4" y2="121.0" stroke="#1b1b1b" stroke-width="1.4"/>
+<circle cx="740.4" cy="205.0" r="6.50" fill="#1b1b1b" stroke="none" stroke-width="0"/>
+<circle cx="789.1" cy="125.0" r="6.50" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<line x1="785.1" y1="121.0" x2="793.1" y2="129.0" stroke="#1b1b1b" stroke-width="1.4"/>
+<line x1="785.1" y1="129.0" x2="793.1" y2="121.0" stroke="#1b1b1b" stroke-width="1.4"/>
+<circle cx="789.1" cy="205.0" r="6.50" fill="#1b1b1b" stroke="none" stroke-width="0"/>
+<circle cx="886.4" cy="125.0" r="6.50" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<line x1="882.4" y1="121.0" x2="890.4" y2="129.0" stroke="#1b1b1b" stroke-width="1.4"/>
+<line x1="882.4" y1="129.0" x2="890.4" y2="121.0" stroke="#1b1b1b" stroke-width="1.4"/>
+<circle cx="886.4" cy="205.0" r="6.50" fill="#1b1b1b" stroke="none" stroke-width="0"/>
+<line x1="594.3" y1="115.0" x2="594.3" y2="72.0" stroke="#1b1b1b" stroke-width="1"/>
+<circle cx="594.3" cy="72.0" r="11.00" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.2"/>
+<text x="594.3" y="72.5" font-size="13" fill="#1b1b1b" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve">1</text>
+<text x="612.3" y="72.0" font-size="13" fill="#1b1b1b" font-weight="400" text-anchor="start" dominant-baseline="central" xml:space="preserve">my recorded frame, +45 Hz</text>
+<text x="30.0" y="328.0" font-size="13.5" fill="#1b1b1b" font-weight="400" text-anchor="start" dominant-baseline="central" xml:space="preserve">Filled dot: CRC OK.  Crossed circle: CRC FAIL.  Shaded: range that decodes (without tracking: about −11 … +111 Hz, from the</text>
+<text x="30.0" y="347.2" font-size="13.5" fill="#1b1b1b" font-weight="400" text-anchor="start" dominant-baseline="central" xml:space="preserve">bin layout in Fig. 7; with tracking: every case tested, −300 … +345 Hz). The tracker reported each added drift to within a few Hz.</text>
 </svg>

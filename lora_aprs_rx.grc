@@ -572,7 +572,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [16, 440]
+    coordinate: [48, 484.0]
     rotation: 0
     state: disabled
 - name: import_0
@@ -1280,7 +1280,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [16, 300]
+    coordinate: [40, 368.0]
     rotation: 0
     state: enabled
 - name: sync_s2v
@@ -1317,7 +1317,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [16, 540]
+    coordinate: [48, 584.0]
     rotation: 0
     state: disabled
 - name: vec_sync
@@ -1411,7 +1411,7 @@ blocks:
     alpha9: '1.0'
     axislabels: 'True'
     bw: samp_rate
-    color1: '0'
+    color1: '1'
     color10: '0'
     color2: '0'
     color3: '0'
@@ -1428,7 +1428,7 @@ blocks:
     grid: 'False'
     gui_hint: 1,0,1,2
     int_max: '-40'
-    int_min: '-110'
+    int_min: '-100'
     label1: ''
     label10: ''
     label2: ''
@@ -1453,7 +1453,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [288, 500]
+    coordinate: [336, 524.0]
     rotation: 0
     state: enabled
 - name: xlating
@@ -1473,7 +1473,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [288, 340]
+    coordinate: [336, 364.0]
     rotation: 0
     state: enabled
 

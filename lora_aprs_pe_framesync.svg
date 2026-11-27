@@ -1,60 +1,95 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 470" width="1100" height="470" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" role="img" aria-label="The five stages of the Frame Sync block">
-<title>The five stages of the Frame Sync block</title>
-<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3d3d3a"/></marker><marker id="ahc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#A32D2D"/></marker><marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F6E56"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="aha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B45309"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B91C1C"/></marker></defs>
-<rect width="100%" height="100%" fill="#ffffff"/>
-<text x="30.0" y="22.0" font-size="15" fill="#2b2b29" font-weight="700" text-anchor="start" dominant-baseline="central">Inside EPB 1 (Frame Sync): what happens to every frame</text>
-<rect x="30.0" y="55.0" width="190.0" height="230.0" rx="10" fill="#F8E6E4" stroke="#A32D2D" stroke-width="1.5"/>
-<text x="125.0" y="78.0" font-size="14" fill="#A32D2D" font-weight="700" text-anchor="middle" dominant-baseline="central">① LISTEN</text>
-<text x="125.0" y="110.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">un-sweep blindly,</text>
-<text x="125.0" y="132.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">slice after slice</text>
-<text x="125.0" y="154.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central"></text>
-<text x="125.0" y="176.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">3 slices in a row with</text>
-<text x="125.0" y="198.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">the peak in one bin</text>
-<text x="125.0" y="220.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">→ a preamble!</text>
-<path d="M220.0 170.0 L243.0 170.0" fill="none" stroke="#A32D2D" stroke-width="1.8" marker-end="url(#ahc)"/>
-<rect x="245.0" y="55.0" width="190.0" height="230.0" rx="10" fill="#F8E6E4" stroke="#A32D2D" stroke-width="1.5"/>
-<text x="340.0" y="78.0" font-size="14" fill="#A32D2D" font-weight="700" text-anchor="middle" dominant-baseline="central">② FINE-TUNE</text>
-<text x="340.0" y="110.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">phase creep between</text>
-<text x="340.0" y="132.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">slices → the fraction</text>
-<text x="340.0" y="154.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">of a bin of tuning error</text>
-<text x="340.0" y="176.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central"></text>
-<text x="340.0" y="198.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">try 4 sampling moments,</text>
-<text x="340.0" y="220.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">keep the sharpest</text>
-<path d="M435.0 170.0 L458.0 170.0" fill="none" stroke="#A32D2D" stroke-width="1.8" marker-end="url(#ahc)"/>
-<rect x="460.0" y="55.0" width="190.0" height="230.0" rx="10" fill="#F8E6E4" stroke="#A32D2D" stroke-width="1.5"/>
-<text x="555.0" y="78.0" font-size="14" fill="#A32D2D" font-weight="700" text-anchor="middle" dominant-baseline="central">③ LINE UP</text>
-<text x="555.0" y="110.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">slide the slices by the</text>
-<text x="555.0" y="132.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">preamble's bin number</text>
-<text x="555.0" y="154.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central"></text>
-<text x="555.0" y="176.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">now preamble chirps</text>
-<text x="555.0" y="198.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">read 0 and the sync</text>
-<text x="555.0" y="220.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">word reads 8, 16</text>
-<path d="M650.0 170.0 L673.0 170.0" fill="none" stroke="#A32D2D" stroke-width="1.8" marker-end="url(#ahc)"/>
-<rect x="675.0" y="55.0" width="190.0" height="230.0" rx="10" fill="#F8E6E4" stroke="#A32D2D" stroke-width="1.5"/>
-<text x="770.0" y="78.0" font-size="14" fill="#A32D2D" font-weight="700" text-anchor="middle" dominant-baseline="central">④ FIND MARKER</text>
-<text x="770.0" y="110.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">first slice where the</text>
-<text x="770.0" y="132.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">down-chirp test wins</text>
-<text x="770.0" y="154.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">= the SFD</text>
-<text x="770.0" y="176.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">check network ID 8, 16</text>
-<text x="770.0" y="198.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">(allowing clock drift)</text>
-<text x="770.0" y="220.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">SFD bin = 2 × tuning error</text>
-<path d="M865.0 170.0 L888.0 170.0" fill="none" stroke="#A32D2D" stroke-width="1.8" marker-end="url(#ahc)"/>
-<rect x="890.0" y="55.0" width="190.0" height="230.0" rx="10" fill="#FBEAD7" stroke="#B45309" stroke-width="2.2"/>
-<text x="985.0" y="78.0" font-size="14" fill="#B45309" font-weight="700" text-anchor="middle" dominant-baseline="central">⑤ DELIVER + TRACK</text>
-<text x="985.0" y="110.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">one corrected slice per</text>
-<text x="985.0" y="132.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">symbol, header first</text>
-<text x="985.0" y="154.0" font-size="12" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central"></text>
-<text x="985.0" y="176.0" font-size="12" fill="#2b2b29" font-weight="600" text-anchor="middle" dominant-baseline="central">NEW: re-centre the</text>
-<text x="985.0" y="198.0" font-size="12" fill="#2b2b29" font-weight="600" text-anchor="middle" dominant-baseline="central">frequency after every</text>
-<text x="985.0" y="220.0" font-size="12" fill="#2b2b29" font-weight="600" text-anchor="middle" dominant-baseline="central">symbol (follows drift)</text>
-<path d="M770.0 285.0 L770.0 330.0 L145.0 330.0 L145.0 287.0" fill="none" stroke="#6b6b66" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#ah)"/>
-<text x="447.5" y="320.0" font-size="11" fill="#6b6b66" font-weight="600" text-anchor="middle" dominant-baseline="central">wrong network ID, or no marker after the preamble → back to listening</text>
-<path d="M955.0 285.0 L955.0 365.0 L105.0 365.0 L105.0 287.0" fill="none" stroke="#6b6b66" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#ah)"/>
-<text x="555.0" y="355.0" font-size="11" fill="#6b6b66" font-weight="600" text-anchor="middle" dominant-baseline="central">frame complete (or header rejected) → back to listening</text>
-<rect x="965.0" y="395.0" width="190.0" height="50.0" rx="8" fill="#ffffff" stroke="#3d3d3a" stroke-width="1.3"/>
-<text x="1060.0" y="412.6" font-size="11" fill="#2b2b29" font-weight="700" text-anchor="middle" dominant-baseline="central">from EPB 2 (decoder)</text>
-<text x="1060.0" y="427.4" font-size="11" fill="#2b2b29" font-weight="400" text-anchor="middle" dominant-baseline="central">"this frame is 93 symbols"</text>
-<path d="M1045.0 395.0 L1045.0 287.0" fill="none" stroke="#A32D2D" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#ahc)"/>
-<text x="30.0" y="410.0" font-size="11" fill="#6b6b66" font-weight="400" text-anchor="start" dominant-baseline="central">Stages ② ③ ④ happen once per frame, in a fraction of a second.</text>
-<text x="30.0" y="428.0" font-size="11" fill="#6b6b66" font-weight="400" text-anchor="start" dominant-baseline="central">Stage ⑤ runs for the whole 3 s of header + payload, and is where the frequency tracking lives.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" width="1000" height="720" font-family="Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" role="img" aria-label="Frame Sync stages and the two de-chirp tests"><title>Frame Sync stages and the two de-chirp tests</title><defs><marker id="a" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#1b1b1b"/></marker><marker id="o" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L10,5 L0,9" fill="none" stroke="#1b1b1b" stroke-width="1.4"/></marker><marker id="r" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#a3312a"/></marker></defs><rect width="100%" height="100%" fill="#ffffff"/>
+<text x="20.0" y="26.0" font-size="19" fill="#1b1b1b" font-weight="700" text-anchor="start" dominant-baseline="central" xml:space="preserve">Fig. 4  Inside the Frame Sync (EPB 1)</text>
+<text x="20.0" y="62.0" font-size="15" fill="#1b1b1b" font-weight="700" text-anchor="start" dominant-baseline="central" xml:space="preserve">(a) What happens to every frame</text>
+<rect x="20.0" y="86.0" width="166.0" height="120.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<rect x="24.0" y="90.0" width="158.0" height="112.0" rx="0" fill="none" stroke="#1b1b1b" stroke-width="0.9"/>
+<text x="103.0" y="110.0" font-size="14" fill="#1b1b1b" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve">1  LISTEN</text>
+<text x="103.0" y="138.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">3 windows in a row,</text>
+<text x="103.0" y="157.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">peak in one bin ±1,</text>
+<text x="103.0" y="176.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">peak/mean &gt; 1.5 ln N</text>
+<polyline points="186.0,146.0 214.0,146.0" fill="none" stroke="#1b1b1b" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="216.0" y="86.0" width="166.0" height="120.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<rect x="220.0" y="90.0" width="158.0" height="112.0" rx="0" fill="none" stroke="#1b1b1b" stroke-width="0.9"/>
+<text x="299.0" y="110.0" font-size="14" fill="#1b1b1b" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve">2  FINE-TUNE</text>
+<text x="299.0" y="138.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">phase step between</text>
+<text x="299.0" y="157.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">windows → f_frac;</text>
+<text x="299.0" y="176.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">best of 4 phases</text>
+<polyline points="382.0,146.0 410.0,146.0" fill="none" stroke="#1b1b1b" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="412.0" y="86.0" width="166.0" height="120.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<rect x="416.0" y="90.0" width="158.0" height="112.0" rx="0" fill="none" stroke="#1b1b1b" stroke-width="0.9"/>
+<text x="495.0" y="110.0" font-size="14" fill="#1b1b1b" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve">3  LINE UP</text>
+<text x="495.0" y="138.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">shift the grid by</text>
+<text x="495.0" y="157.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">the peak bin:</text>
+<text x="495.0" y="176.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">preamble → bin 0</text>
+<polyline points="578.0,146.0 606.0,146.0" fill="none" stroke="#1b1b1b" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="608.0" y="86.0" width="166.0" height="120.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<rect x="612.0" y="90.0" width="158.0" height="112.0" rx="0" fill="none" stroke="#1b1b1b" stroke-width="0.9"/>
+<text x="691.0" y="110.0" font-size="14" fill="#1b1b1b" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve">4  FIND SFD</text>
+<text x="691.0" y="138.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">down test wins →</text>
+<text x="691.0" y="157.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">sync word 8, 16?</text>
+<text x="691.0" y="176.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">f_int, timing, drift</text>
+<polyline points="774.0,146.0 802.0,146.0" fill="none" stroke="#1b1b1b" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="804.0" y="86.0" width="166.0" height="120.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<rect x="808.0" y="90.0" width="158.0" height="112.0" rx="0" fill="none" stroke="#1b1b1b" stroke-width="0.9"/>
+<text x="887.0" y="110.0" font-size="14" fill="#1b1b1b" font-weight="700" text-anchor="middle" dominant-baseline="central" xml:space="preserve">5  DELIVER + TRACK</text>
+<text x="887.0" y="138.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">one window per</text>
+<text x="887.0" y="157.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">symbol, header first;</text>
+<text x="887.0" y="176.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">track f each symbol</text>
+<polyline points="691.0,206.0 691.0,240.0 133.0,240.0 133.0,208.0" fill="none" stroke="#1b1b1b" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="397.0" y="228.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">wrong sync word, or no SFD after the preamble</text>
+<polyline points="857.0,206.0 857.0,272.0 73.0,272.0 73.0,208.0" fill="none" stroke="#1b1b1b" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="495.0" y="260.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">frame done, or header rejected</text>
+<polyline points="927.0,300.0 927.0,208.0" fill="none" stroke="#1b1b1b" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#o)"/>
+<text x="990.0" y="312.0" font-size="13" fill="#1b1b1b" font-weight="400" text-anchor="end" dominant-baseline="central" xml:space="preserve">from PHY Decoder: n_sym</text>
+<text x="20.0" y="350.0" font-size="15" fill="#1b1b1b" font-weight="700" text-anchor="start" dominant-baseline="central" xml:space="preserve">(b) Every window is de-chirped both ways while searching for the SFD</text>
+<text x="48.0" y="505.0" font-size="19" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', Times, 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" xml:space="preserve">w[n]</text>
+<polyline points="74.0,505.0 110.0,505.0" fill="none" stroke="#1b1b1b" stroke-width="1.3" marker-end="url(#a)"/>
+<circle cx="110.0" cy="505.0" r="3.20" fill="#1b1b1b" stroke="none" stroke-width="0"/>
+<polyline points="110.0,505.0 110.0,450.0 164.0,450.0" fill="none" stroke="#1b1b1b" stroke-width="1.3" marker-end="url(#a)"/>
+<polyline points="110.0,505.0 110.0,560.0 164.0,560.0" fill="none" stroke="#1b1b1b" stroke-width="1.3" marker-end="url(#a)"/>
+<circle cx="180.0" cy="450.0" r="15.00" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<line x1="170.7" y1="440.7" x2="189.3" y2="459.3" stroke="#1b1b1b" stroke-width="1.3"/>
+<line x1="170.7" y1="459.3" x2="189.3" y2="440.7" stroke="#1b1b1b" stroke-width="1.3"/>
+<polyline points="180.0,404.0 180.0,433.0" fill="none" stroke="#1b1b1b" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="180.0" y="392.0" font-size="17" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', Times, 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" xml:space="preserve">c<tspan baseline-shift="super" font-size="72%">*</tspan>[n]</text>
+<polyline points="195.0,450.0 240.0,450.0" fill="none" stroke="#1b1b1b" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="242.0" y="426.0" width="76.0" height="48.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="280.0" y="450.0" font-size="17" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', Times, 'Liberation Serif', 'DejaVu Serif', serif" xml:space="preserve">FFT</text>
+<polyline points="318.0,450.0 350.0,450.0" fill="none" stroke="#1b1b1b" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="352.0" y="426.0" width="64.0" height="48.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="384.0" y="450.0" font-size="17" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', Times, 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" xml:space="preserve">|·|<tspan baseline-shift="super" font-size="72%">2</tspan></text>
+<polyline points="416.0,450.0 450.0,450.0" fill="none" stroke="#1b1b1b" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="452.0" y="426.0" width="104.0" height="48.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="504.0" y="450.0" font-size="15" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', Times, 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" xml:space="preserve">max, arg max</text>
+<text x="504.0" y="488.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">up test</text>
+<circle cx="180.0" cy="560.0" r="15.00" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<line x1="170.7" y1="550.7" x2="189.3" y2="569.3" stroke="#1b1b1b" stroke-width="1.3"/>
+<line x1="170.7" y1="569.3" x2="189.3" y2="550.7" stroke="#1b1b1b" stroke-width="1.3"/>
+<polyline points="180.0,514.0 180.0,543.0" fill="none" stroke="#1b1b1b" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="180.0" y="502.0" font-size="17" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', Times, 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" xml:space="preserve">c[n]</text>
+<polyline points="195.0,560.0 240.0,560.0" fill="none" stroke="#1b1b1b" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="242.0" y="536.0" width="76.0" height="48.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="280.0" y="560.0" font-size="17" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', Times, 'Liberation Serif', 'DejaVu Serif', serif" xml:space="preserve">FFT</text>
+<polyline points="318.0,560.0 350.0,560.0" fill="none" stroke="#1b1b1b" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="352.0" y="536.0" width="64.0" height="48.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="384.0" y="560.0" font-size="17" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', Times, 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" xml:space="preserve">|·|<tspan baseline-shift="super" font-size="72%">2</tspan></text>
+<polyline points="416.0,560.0 450.0,560.0" fill="none" stroke="#1b1b1b" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="452.0" y="536.0" width="104.0" height="48.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="504.0" y="560.0" font-size="15" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" font-family="'Times New Roman', Times, 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" xml:space="preserve">max, arg max</text>
+<text x="504.0" y="598.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">down test</text>
+<polyline points="556.0,450.0 600.0,450.0 600.0,493.0 618.0,493.0" fill="none" stroke="#1b1b1b" stroke-width="1.3" marker-end="url(#a)"/>
+<polyline points="556.0,560.0 600.0,560.0 600.0,517.0 618.0,517.0" fill="none" stroke="#1b1b1b" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="620.0" y="467.0" width="120.0" height="76.0" rx="0" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="680.0" y="488.1" font-size="15" fill="#1b1b1b" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">compare</text>
+<text x="680.0" y="506.3" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">down &gt; up ?</text>
+<text x="680.0" y="523.2" font-size="13" fill="#666666" font-weight="400" text-anchor="middle" dominant-baseline="central" xml:space="preserve">→ SFD found</text>
+<text x="770.0" y="452.0" font-size="15" fill="#1b1b1b" font-weight="400" text-anchor="start" dominant-baseline="central" xml:space="preserve">up-chirp peak  k = s + τ + f</text>
+<text x="770.0" y="473.3" font-size="15" fill="#1b1b1b" font-weight="400" text-anchor="start" dominant-baseline="central" xml:space="preserve">down-chirp peak  k = f − τ − d</text>
+<text x="770.0" y="512.0" font-size="13.5" fill="#666666" font-weight="400" text-anchor="start" dominant-baseline="central" xml:space="preserve">τ  timing offset (chips)</text>
+<text x="770.0" y="531.2" font-size="13.5" fill="#666666" font-weight="400" text-anchor="start" dominant-baseline="central" xml:space="preserve">f  carrier offset (bins)</text>
+<text x="770.0" y="550.3" font-size="13.5" fill="#666666" font-weight="400" text-anchor="start" dominant-baseline="central" xml:space="preserve">d  clock-drift slip,</text>
+<text x="770.0" y="569.5" font-size="13.5" fill="#666666" font-weight="400" text-anchor="start" dominant-baseline="central" xml:space="preserve">    read from the sync word</text>
+<text x="20.0" y="650.0" font-size="14" fill="#1b1b1b" font-weight="400" text-anchor="start" dominant-baseline="central" xml:space="preserve">Timing moves the two peaks in opposite directions, carrier offset in the same direction, so one up reading</text>
+<text x="20.0" y="669.9" font-size="14" fill="#1b1b1b" font-weight="400" text-anchor="start" dominant-baseline="central" xml:space="preserve">and one down reading separate τ from f.  f_int = (k_SFD + d) / 2.   Range: |CFO| &lt; BW/4 = ±31.25 kHz (±72 ppm at 432 MHz).</text>
+<text x="20.0" y="689.8" font-size="14" fill="#1b1b1b" font-weight="400" text-anchor="start" dominant-baseline="central" xml:space="preserve">The clock-drift correction then stretches every later window: L_eff = L (1 − CFO / f_c).</text>
 </svg>

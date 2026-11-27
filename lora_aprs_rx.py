@@ -117,7 +117,7 @@ class lora_aprs_rx(gr.top_block, Qt.QWidget):
 
         labels = ['', '', '', '', '',
                   '', '', '', '', '']
-        colors = [0, 0, 0, 0, 0,
+        colors = [1, 0, 0, 0, 0,
                   0, 0, 0, 0, 0]
         alphas = [1.0, 1.0, 1.0, 1.0, 1.0,
                   1.0, 1.0, 1.0, 1.0, 1.0]
@@ -130,7 +130,7 @@ class lora_aprs_rx(gr.top_block, Qt.QWidget):
             self.waterfall.set_color_map(i, colors[i])
             self.waterfall.set_line_alpha(i, alphas[i])
 
-        self.waterfall.set_intensity_range(-110, -40)
+        self.waterfall.set_intensity_range(-100, -40)
 
         self._waterfall_win = sip.wrapinstance(self.waterfall.qwidget(), Qt.QWidget)
 

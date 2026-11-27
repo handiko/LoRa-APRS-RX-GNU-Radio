@@ -29,7 +29,7 @@ The files:
 - **lora_aprs_rx.grc**: the flowgraph
 - **lora_aprs_rx_explained.md**: the technical write-up, with the equations and every test table
 - **lora_rx_plain_english.md**: my earlier write-up of the original LoRa receiver this one grew from. It goes deeper into how a LoRa receiver separates timing errors from tuning errors.
-- **lora_aprs_pe_\*.svg**: the eleven diagrams in this document. Keep them in the same folder.
+- **lora_aprs_pe_\*.svg**: the twelve figures in this document (two of them built from my own screenshots). Keep them in the same folder.
 
 Every chart of measured data in here comes from a real recording of my own tracker. None of them are sketched.
 
@@ -53,7 +53,7 @@ Here is the whole receiver on one page:
 
 ![The whole receiver: RTL-SDR, Xlating filter, Frame Sync, stock un-sweep chain, decoder, APRS parser](lora_aprs_pe_big_picture.svg)
 
-Green boxes are stock GNU Radio blocks, coral ones are my three Embedded Python Blocks, grey ones are displays. Solid arrows carry samples; dashed arrows carry messages, once per frame. Keep this picture in mind; the rest of the story walks through it from left to right and top to bottom.
+Plain boxes are stock GNU Radio blocks, double-bordered ones are my three Embedded Python Blocks, and the little scope icon marks a display. A dashed box groups the DSP steps that live inside one GRC block (the Frequency Xlating FIR Filter is a mixer, a low-pass filter and a decimator in one). Solid arrows carry samples; dashed arrows with open heads carry messages, once per frame. Keep this picture in mind; the rest of the story walks through it from left to right and top to bottom.
 
 ---
 
@@ -100,7 +100,7 @@ and symbol $s$ is the same chirp started $s$ chips further along its sweep.
 
 ![Anatomy of a LoRa APRS frame at SF12: preamble, sync word, SFD, header, payload, and the payload bytes](lora_aprs_pe_frame.svg)
 
-The top strip is the frequency of my tracker's signal, chirp by chirp. The payload chirps are the real values I decoded from my recording. Underneath is the frame on a time scale, and at the bottom, what the 85 payload bytes say.
+Panel (a) is a real screenshot of my tracker keying up, newest at the top. You can count the eight identical preamble chirps, the two sync-word chirps, and the SFD's down-chirps sloping the other way, before the payload chirps start at all sorts of different points in the sweep. (The screenshot caught only the first payload symbols; the rest of the 2.8 s payload hadn't arrived yet.) Panel (b) is the whole frame on a time scale, and (c) is what the 85 payload bytes say.
 
 | Part | Length | Duration | What it's for |
 |---|---|---|---|
@@ -135,7 +135,7 @@ Nothing exotic here, two blocks:
 
 Why 4 per chip, when reading a chirp only needs 1? Timing. If I take my one-per-chip samples half a chip off, the chirp reads up to 4 dB weaker and the decision gets ambiguous. With 4 per chip I can pick the best of four sampling moments later.
 
-A little bonus I got for free: the dongle's reference crystal runs at 28.8 MHz, and 15 × 28.8 = **432.000 MHz exactly**. That harmonic shows up on my waterfall as a steady vertical line, 150 kHz below my channel. With the dongle at 431.950 MHz, it lands outside the filter and does no harm. You can spot it in my screenshots.
+A little bonus I got for free: the dongle's reference crystal runs at 28.8 MHz, and 15 × 28.8 = 432.000 MHz. That harmonic shows up on my waterfall as a steady vertical line, about 140 kHz below my channel. On my screen it sits near 432.01 MHz rather than exactly 432.000, because the dongle's own crystal error moves the harmonic too. With the dongle at 431.950 MHz, it lands well outside the channel filter and does no harm. You can spot it in Fig. 12.
 
 ### Step 2: mixing with an opposite sweep
 
@@ -301,9 +301,9 @@ I recorded one frame in Gqrx: 300 kS/s, centred on 432.150 MHz, 32 MB for a sing
 
 Then I did what I should probably have done first: I measured the recording **symbol by symbol**. For each of the 93 header and payload chirps, how far does its peak sit from the centre of its bin?
 
-![The measured position of each symbol's peak, with the green 'still decodes' band and the red 'wrong bits' band](lora_aprs_pe_drift_measured.svg)
+![The measured position of each symbol's peak, with the shaded 'wrong bits' bands above and below](lora_aprs_pe_drift_measured.svg)
 
-The blue line is what a receiver without tracking sees in my real frame. (Ignore the dashed red line and the coloured bands for a minute; they come later.)
+The solid line with dots is what a receiver without tracking sees in my real frame. (Ignore the dashed grey line and the shaded bands for a minute; they come later.)
 
 - **Header and the first ~25 payload chirps:** flat, about −0.13 bin. Steady.
 - **From about 0.8 s into the payload:** a steady climb.
@@ -336,7 +336,7 @@ The safety margin is **lopsided**:
 Suddenly everything fitted:
 
 - **My recorded frame drifted up** (+45 Hz). Its 38 misread chirps were all one bin *high*, inside the margin. Harmless. It decoded.
-- **The same drift going down** (the dashed red line in the chart above) pushes chirps one bin *low* from about symbol 46. One of those is enough.
+- **The same drift going down** (the dashed grey line in Fig. 6) pushes chirps one bin *low* from about symbol 46. One of those is enough.
 - **The iGates** don't care, because a real LoRa receiver follows the frequency through the payload. Mine didn't.
 
 ### Testing the prediction
@@ -351,7 +351,7 @@ A theory is only worth something if it predicts. So I took the real recording an
 
 **Fifteen hertz downward, half a bin, breaks every frame.** At 432 MHz that's 0.035 ppm in three seconds. A plain crystal does that without even trying.
 
-Back to my live session: from frame 4 on, the tuning error fell steadily from frame to frame: +334, +298, +293, +276, +254, +231, +206 Hz. A tracker whose frequency falls between frames is very likely falling *within* frames too. I didn't record those frames, so I can't prove it, but it's the only explanation that fits everything I saw (I'd say about 80 %). And the fix below handles it either way.
+Back to my live session: from frame 4 on, the tuning error fell steadily from frame to frame: +334, +298, +293, +276, +254, +231, +206 Hz. A tracker whose frequency falls between frames is very likely falling *within* frames too. I didn't record those frames, so I can't prove it, but it's the only explanation that fits everything I saw (I'd have said about 80 % at the time; the console later settled it, see below). And the fix below handles it either way.
 
 Why didn't my simulations catch it? I'd tested with the EPFL gr-lora_sdr transmitter as a signal generator, and I checked afterwards: it places symbols on the lowest bin of each group too, exactly like my tracker. So the lopsided margin was there in simulation all along. The problem was me: **every drift I simulated went upward**, the one direction my receiver tolerated. A simulation only tests what you think of putting into it.
 
@@ -385,7 +385,7 @@ The cost is one extra 4096-point FFT per 32.8 ms chirp. Pocket change. It still 
 
 ![With tracking on, the offset of every symbol stays within ±0.2 bin; without it, the peaks slide to the bin edge and then read in the next bin](lora_aprs_pe_tracking_result.svg)
 
-Orange is without tracking: the peaks slide to the bin edge and wrap into the next bin. Blue is with tracking: every chirp stays within **±0.2 bin** of its centre. Teal is what the tracker applied: **+45 Hz** by the end, the same drift I'd measured by hand. That was a good moment.
+Open circles are without tracking: the peaks slide to the bin edge and wrap into the next bin. Filled dots are with tracking: every chirp stays within **±0.2 bin** of its centre. The solid line is what the tracker applied: **+45 Hz** by the end, the same drift I'd measured by hand. That was a good moment.
 
 Then I threw extra drift at my real frame, both ways:
 
@@ -405,6 +405,15 @@ Then I threw extra drift at my real frame, both ways:
 Every number it reported matches the drift I added, to within a few hertz. So "frequency tracked" on the console isn't just a debug line: it's a free measurement of my tracker's oscillator, every frame.
 
 And then the real test: back on air, with the updated flowgraph. **YB1SDL-9 decodes live.** I may have cheered a little.
+
+Later, the console handed me the proof I'd been missing. Frame 25 of one session said:
+
+```
+[LoRa sync] frame 25: frequency tracked -122 Hz over the payload
+[LoRa RX] frame 25  len 95  CR 4/5  CRC OK  CFO -3534 Hz  SNR 14.0 dB
+```
+
+**Minus 122 Hz**, downward, during a single payload. That's about ten times the −11 Hz my old receiver could survive, so without tracking that frame would almost certainly have failed its CRC, exactly like the nine on my first night. With tracking it decoded cleanly (it's in the screenshot in Fig. 12, under How to run it). So the downward-drift story is no longer a guess at "about 80 %": my tracker really does drift downward within a frame, by far more than the old receiver could handle.
 
 Here's the whole hunt on one page, dead end included:
 
@@ -486,9 +495,13 @@ You'll see three lines per frame, then the APRS block:
 
 "Frequency tracked" is how far your tracker's oscillator moved during that transmission. It's become my favourite number on the screen.
 
+Here's what that looks like on my screen, mid-decode:
+
+![A live decode: waterfall, blind de-chirp plot, synchronised spectrum and console, with numbered callouts](lora_aprs_pe_screens.svg)
+
 On the GUI:
 
-- **Waterfall**: the whole 1 MHz. A frame is a 125 kHz stripe at 432.150 MHz for 2–4 s, next to the 432.000 MHz spur line.
+- **Waterfall**: the whole 1 MHz. A frame is a 125 kHz stripe at 432.150 MHz for 2–4 s, next to the dongle's DC line at 431.95 MHz and the reference spur near 432.01 MHz.
 - **Blind de-chirp plot**: one dot per 32.8 ms slice. A preamble is a flat run of dots; the sync word is two steps.
 - **Synchronised spectrum**: one sharp spike per symbol, once the Frame Sync has done its job.
 
@@ -506,7 +519,7 @@ A few notes:
 There's a lot of room for improvement!
 
 - **A symmetric group decision.** LoRa always transmits on the *lowest* bin of each group, so the decoder could round to the nearest group start instead of rounding down. That would give about ±1.5 bins of margin both ways, even without tracking. It needs testing against more trackers than mine first.
-- **Record a frame that fails live**, to confirm the downward-drift story directly instead of at 80 %.
+- **Record a frame with a big "frequency tracked" value** (like the −122 Hz one), to see the shape of a downward drift as closely as I saw the +45 Hz one.
 - Test drift beyond ±300 Hz per frame.
 - Handle **overlapping frames** (two trackers at once).
 - A proper **iGate output**: forward the TNC2 lines to APRS-IS through a stock Socket PDU.
