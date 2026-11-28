@@ -541,3 +541,10 @@ There's a lot of room for improvement!
 - The **LoRa APRS** firmware community, for settling on the `<\xFF\x01` + TNC2 format that makes all of this so simple.
 - **aprslib**, for checking my APRS parsing against.
 - The **iGates around me** that kept decoding YB1SDL-9 while my receiver couldn't. Proof that the problem was mine.
+
+## Other SDR Receiver Projects
+- [TETRA Rx](https://handiko.github.io/TETRA-Rx/)
+- [DMR Voice Receiver](https://handiko.github.io/DMR-Voice-Receiver/)
+- [GPS L1 C/A Receiver](https://handiko.github.io/GPS-L1-CA-Rx/)
+- [GNU Radio LoRa APRS  Rx](https://handiko.github.io/LoRa-APRS-RX-GNU-Radio/)
+- [NB-IoT Receiver](https://handiko.github.io/NBIoT-Rx/)
